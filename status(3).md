@@ -2,15 +2,14 @@
 
 #### Your name
 
-TODO
-
+Gian Villafane
 #### Your section leader's name
 
-TODO
+Ristia Khondaker
 
 #### Project title
 
-TODO
+OwlSecure: A phishing awareness simulator
 
 ***
 
@@ -18,12 +17,21 @@ Short answers for the below questions suffice. If you want to alter your plan fo
 
 #### What have you done for your project so far?
 
-TODO
+Made code to send email
+
+made templates of different phishing scenarios
+
+can send links in the text
 
 #### What have you not done for your project yet?
 
-TODO
+made the webpage that pulls up to show phishing awareness tips
+format emails to look realistic with logos
+track how many times they clicked
+
 
 #### What problems, if any, have you encountered?
 
-TODO
+had to figure out how to send email as html so that i could include a clickable word that works as link. 
+
+Idk how i will be able to take people to my website using flask. Like if i would have to upload to the internet or can host locally
